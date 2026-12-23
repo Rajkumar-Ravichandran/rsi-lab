@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "week": "2026-W02",
+  "run_id": "sketch-incomplete-v1",
+  "capability_delta": {
+    "claim": "Incomplete sketch for hold path.",
+    "evidence_url": "https://example.com/evidence/incomplete",
+    "evidence_kind": "artifact"
+  },
+  "durable_asset": {
+    "uri": "examples/rounds/week-sketch-incomplete.json",
+    "summary": "Fixture missing weak_link decision."
+  },
+  "automation_delta": {
+    "artifact": "rsi-lab gate-round",
+    "shortens": "Detects incomplete rounds."
+  },
+  "weak_link": {
+    "question": "What is missing?",
+    "decision": "",
+    "falsifier": ""
+  }
+}

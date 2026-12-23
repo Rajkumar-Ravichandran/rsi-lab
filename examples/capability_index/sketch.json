@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-23",
+  "metrics": [
+    {
+      "id": "practice_round_gate_tests",
+      "value": 3,
+      "verifier_command": "pytest tests/test_round_gate.py -q"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "week": "2026-W03",
+  "run_id": "sketch-abstain-v1",
+  "capability_delta": {
+    "claim": "Claim without checkable evidence URL."
+  },
+  "durable_asset": {
+    "uri": "examples/rounds/week-sketch-abstain.json",
+    "summary": "Abstain path fixture."
+  },
+  "automation_delta": {
+    "artifact": "rsi-lab gate-round",
+    "shortens": "Surfaces claim-only capability deltas."
+  },
+  "weak_link": {
+    "question": "When is abstain_review appropriate?",
+    "decision": "When structure is valid but evidence is missing.",
+    "falsifier": "If evidence_url is added, decision must upgrade to ship or hold on other grounds."
+  }
+}
