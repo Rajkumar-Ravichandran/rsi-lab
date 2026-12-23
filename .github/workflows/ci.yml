@@ -44,6 +44,7 @@ jobs:
             examples/safelabs-eval/hold-sketch.json
             examples/clawprobench/hold-sketch.json
             examples/agentdojo/hold-sketch.json
+            examples/pinchbench/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
