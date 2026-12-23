@@ -8,9 +8,11 @@ import sys
 from pathlib import Path
 
 from .export import export_eval_verdict
-from .portable_validate import validate_harness_eval_verdict_file
+from .portable_validate import (
+    validate_capability_index_file,
+    validate_harness_eval_verdict_file,
+)
 from .index_gate import gate_capability_index
-from .index_load import load_capability_index
 from .retention import load_rounds_from_dir, validate_chain
 from .round_gate import gate_round
 from .round_load import load_round_file
@@ -41,8 +43,7 @@ def _cmd_gate_index(args: argparse.Namespace) -> int:
 
 
 def _cmd_validate_index(args: argparse.Namespace) -> int:
-    raw = json.loads(Path(args.path).read_text(encoding="utf-8"))
-    doc = load_capability_index(raw)
+    doc = validate_capability_index_file(Path(args.path))
     print(json.dumps({"status": "ok", "as_of": doc["as_of"], "metrics": len(doc["metrics"])}))
     return 0
 
@@ -135,7 +136,7 @@ def main(argv: list[str] | None = None) -> int:
     p_gix.set_defaults(func=_cmd_gate_index)
 
     p_idx = sub.add_parser("validate-index", help="validate a capability index snapshot")
-    p_idx.add_argument("path")
+    p_idx.add_argument("path", help="capability index JSON (schemas/capability_index.v1.json)")
     p_idx.set_defaults(func=_cmd_validate_index)
 
     args = parser.parse_args(argv)

@@ -8,6 +8,11 @@ from typing import Any
 
 from .errors import RoundError
 from .eval_verdict import _EVAL_STATUSES, load_evaluator_row, summarize_evaluators
+from .index_load import load_capability_index
+
+_INDEX_TOP_KEYS = frozenset({"schema_version", "as_of", "metrics"})
+_INDEX_METRIC_KEYS = frozenset({"id", "value", "verifier_command", "retire_after"})
+_GATE_DECISIONS = frozenset({"ship", "hold", "abstain_review"})
 
 _TOP_LEVEL_KEYS = frozenset({
     "schema_version",
@@ -76,3 +81,55 @@ def validate_harness_eval_verdict_portable(doc: Any) -> dict[str, Any]:
 def validate_harness_eval_verdict_file(path: Path) -> dict[str, Any]:
     raw = json.loads(path.read_text(encoding="utf-8"))
     return validate_harness_eval_verdict_portable(raw)
+
+
+def validate_capability_index_portable(doc: Any) -> dict[str, Any]:
+    """Validate capability index against schemas/capability_index.v1.json (no jsonschema dep)."""
+    if not isinstance(doc, dict):
+        raise RoundError("capability_index must be a JSON object")
+    extra = set(doc) - _INDEX_TOP_KEYS
+    if extra:
+        raise RoundError(f"capability_index has unknown keys: {sorted(extra)}")
+    metrics_raw = doc.get("metrics")
+    if isinstance(metrics_raw, list):
+        for index, row in enumerate(metrics_raw, start=1):
+            where = f"capability_index.metrics[{index}]"
+            if not isinstance(row, dict):
+                raise RoundError(f"{where} must be an object")
+            metric_extra = set(row) - _INDEX_METRIC_KEYS
+            if metric_extra:
+                raise RoundError(f"{where} has unknown keys: {sorted(metric_extra)}")
+            retire = row.get("retire_after")
+            if retire is not None and (not isinstance(retire, str) or not retire.strip()):
+                raise RoundError(f"{where}.retire_after must be a non-empty string when set")
+    normalized = load_capability_index(doc)
+    seen: set[str] = set()
+    for row in normalized["metrics"]:
+        if row["id"] in seen:
+            raise RoundError(f"duplicate metric id {row['id']!r}")
+        seen.add(row["id"])
+    return normalized
+
+
+def validate_capability_index_file(path: Path) -> dict[str, Any]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    return validate_capability_index_portable(raw)
+
+
+def validate_gate_receipt(doc: Any) -> dict[str, Any]:
+    """Structural check for gate-round / gate-index receipts."""
+    if not isinstance(doc, dict):
+        raise RoundError("gate receipt must be a JSON object")
+    decision = doc.get("decision")
+    if decision not in _GATE_DECISIONS:
+        raise RoundError(f"gate receipt decision must be one of {sorted(_GATE_DECISIONS)}")
+    passed = doc.get("passed")
+    if type(passed) is not bool:
+        raise RoundError("gate receipt passed must be a boolean")
+    reasons = doc.get("reasons")
+    if not isinstance(reasons, list):
+        raise RoundError("gate receipt reasons must be an array")
+    for index, reason in enumerate(reasons, start=1):
+        if not isinstance(reason, str):
+            raise RoundError(f"gate receipt reasons[{index}] must be a string")
+    return doc

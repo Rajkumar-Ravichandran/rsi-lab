@@ -18,6 +18,7 @@ fi
 "$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-export-hold.json').read_text()); b=json.loads(Path('examples/exports/verdict-eval-hold-golden.json').read_text()); assert a==b"
 "$PY" -m rsi_lab validate-export /tmp/rsi-export.json
 "$PY" -m rsi_lab validate-export /tmp/rsi-export-hold.json
+"$PY" -m rsi_lab validate-index examples/capability_index/sketch.json
 "$PY" -m rsi_lab gate-index examples/capability_index/sketch.json
 "$PY" -m pytest -q
 echo "weekly_tick ok"
