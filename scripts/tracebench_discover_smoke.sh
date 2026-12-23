@@ -78,3 +78,4 @@ run_hub_sketch "$TB/examples/pandaprobe/hold-sketch.json" pandaprobe-discover-im
 run_hub_sketch "$TB/examples/traceroot/hold-sketch.json" traceroot-discover-import hold traceroot-hold
 run_hub_sketch "$TB/examples/agentstrace/hold-sketch.json" agentstrace-discover-import hold agentstrace-hold
 run_hub_sketch "$TB/examples/agentrail/hold-sketch.json" agentrail-discover-import hold agentrail-hold
+run_hub_sketch "$TB/examples/noca/hold-sketch.json" noca-discover-import hold noca-hold
