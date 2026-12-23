@@ -13,15 +13,19 @@ Uses `examples/chain/2026-W11-continue.json` (all required evaluators **pass**) 
 
 For **hold** path, use a round with failing required evaluators (see `examples/rounds/week-sketch-eval-hold.json`) or the hub compose stack over row fixtures.
 
+Gate receipt goldens for integrators: `examples/receipts/` (`validate-receipt`, schema `gate_receipt.v1.json`).
+
 ## Hub compose
 
-Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**). Hub manifest: **13** pinned sketches (incl. claw-eval Pass^3 via `compose_claw_eval_discover_stack`).
+Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**).
+
+Portfolio verifier: `agent-evals-lab/scripts/verify_discover_ship_sketches.py` — **26** manifest cases (tinman, agent-crop, autofa, …). TraceBench portable-discover smoke: **24** offline `*-discover-import` rows (`tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS`).
 
 ## Practice vs benchmark
 
 | Artifact | Gate |
 |----------|------|
-| `rsi-lab gate-round` | Human+agent weekly rhythm |
+| `rsi-lab gate-round` / `validate-receipt` | Human+agent weekly rhythm (`examples/receipts/`) |
 | TraceBench `discover-ship-gate` | Portfolio RELAI discover audit |
 
 Both can run on the same exported verdict file when evidence and eval status align.
