@@ -95,3 +95,4 @@ run_hub_sketch "$TB/examples/deepeval/hold-sketch.json" deepeval-discover-import
 run_hub_sketch "$TB/examples/trulens/hold-sketch.json" trulens-discover-import hold trulens-hold
 run_hub_sketch "$TB/examples/openlit/hold-sketch.json" openlit-discover-import hold openlit-hold
 run_hub_sketch "$TB/examples/mlflow/hold-sketch.json" mlflow-discover-import hold mlflow-hold
+run_hub_sketch "$TB/examples/laminar/hold-sketch.json" laminar-discover-import hold laminar-hold
