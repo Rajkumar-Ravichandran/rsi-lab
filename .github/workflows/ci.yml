@@ -55,6 +55,7 @@ jobs:
             examples/cyberplayground-web/hold-sketch.json
             examples/skillsbench/hold-sketch.json
             examples/nemogym/hold-sketch.json
+            examples/agentenv/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
