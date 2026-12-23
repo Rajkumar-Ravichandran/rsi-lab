@@ -62,3 +62,4 @@ run_hub_sketch "$TB/examples/safelabs-eval/hold-sketch.json" safelabs-eval-disco
 run_hub_sketch "$TB/examples/clawprobench/hold-sketch.json" clawprobench-discover-import hold clawprobench-hold
 run_hub_sketch "$TB/examples/agentdojo/hold-sketch.json" agentdojo-discover-import hold agentdojo-hold
 run_hub_sketch "$TB/examples/pinchbench/hold-sketch.json" pinchbench-discover-import hold pinchbench-hold
+run_hub_sketch "$TB/examples/seclaw/hold-sketch.json" seclaw-discover-import hold seclaw-hold
