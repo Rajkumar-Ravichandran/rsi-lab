@@ -100,3 +100,4 @@ run_hub_sketch "$TB/examples/helicone/hold-sketch.json" helicone-discover-import
 run_hub_sketch "$TB/examples/autoevals/hold-sketch.json" autoevals-discover-import hold autoevals-hold
 run_hub_sketch "$TB/examples/langsmith/hold-sketch.json" langsmith-discover-import hold langsmith-hold
 run_hub_sketch "$TB/examples/ragas/hold-sketch.json" ragas-discover-import hold ragas-hold
+run_hub_sketch "$TB/examples/promptfoo/hold-sketch.json" promptfoo-discover-import hold promptfoo-hold
