@@ -98,3 +98,4 @@ run_hub_sketch "$TB/examples/mlflow/hold-sketch.json" mlflow-discover-import hol
 run_hub_sketch "$TB/examples/laminar/hold-sketch.json" laminar-discover-import hold laminar-hold
 run_hub_sketch "$TB/examples/helicone/hold-sketch.json" helicone-discover-import hold helicone-hold
 run_hub_sketch "$TB/examples/autoevals/hold-sketch.json" autoevals-discover-import hold autoevals-hold
+run_hub_sketch "$TB/examples/langsmith/hold-sketch.json" langsmith-discover-import hold langsmith-hold
