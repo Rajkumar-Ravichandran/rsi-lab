@@ -54,3 +54,4 @@ run_hub_sketch "$TB/examples/kitaru/hold-sketch.json" kitaru-discover-import hol
 run_hub_sketch "$TB/examples/vercel-agent-eval/hold-sketch.json" vercel-agent-eval-discover-import hold vercel-agent-eval-hold
 run_hub_sketch "$TB/examples/parsebench/hold-sketch.json" parsebench-discover-import hold parsebench-hold
 run_hub_sketch "$TB/examples/strands-eval/hold-sketch.json" strands-eval-discover-import hold strands-eval-hold
+run_hub_sketch "$TB/examples/roller/bench-hold-sketch.json" roller-bench-discover-import hold roller-bench-hold
