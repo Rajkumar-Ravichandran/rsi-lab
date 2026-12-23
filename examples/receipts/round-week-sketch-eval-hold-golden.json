@@ -1,0 +1,10 @@
+{
+  "decision": "hold",
+  "passed": false,
+  "reasons": [
+    "eval_verdict has required evaluator failure or inconclusive"
+  ],
+  "week": "2026-W04",
+  "run_id": "sketch-eval-hold-v1",
+  "eval_gate": "hold"
+}

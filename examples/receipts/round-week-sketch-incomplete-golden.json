@@ -1,0 +1,10 @@
+{
+  "decision": "hold",
+  "passed": false,
+  "reasons": [
+    "weak_link.decision is required for ship",
+    "weak_link.falsifier is required for ship"
+  ],
+  "week": "2026-W02",
+  "run_id": "sketch-incomplete-v1"
+}
