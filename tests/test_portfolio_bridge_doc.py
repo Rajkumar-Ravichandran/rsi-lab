@@ -49,10 +49,11 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "seclaw-discover-import" in text
     assert "adr-detector-discover-import" in text
     assert "kevlar-discover-import" in text
+    assert "agent-eval-loop-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**37** trend" in text
+    assert "**38** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
