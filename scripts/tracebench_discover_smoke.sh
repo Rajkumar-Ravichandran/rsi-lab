@@ -73,3 +73,4 @@ run_hub_sketch "$TB/examples/cyberplayground-web/hold-sketch.json" cyberplaygrou
 run_hub_sketch "$TB/examples/skillsbench/hold-sketch.json" skillsbench-discover-import hold skillsbench-hold
 run_hub_sketch "$TB/examples/nemogym/hold-sketch.json" nemogym-discover-import hold nemogym-hold
 run_hub_sketch "$TB/examples/agentenv/hold-sketch.json" agentenv-discover-import hold agentenv-hold
+run_hub_sketch "$TB/examples/clawbench/hold-sketch.json" clawbench-discover-import hold clawbench-hold
