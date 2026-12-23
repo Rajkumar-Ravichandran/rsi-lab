@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 35
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 36
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 33
-EXPECTED_HUB_GOAL_VERIFY_PYTEST = 12
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 55
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 34
+EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 61
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -25,7 +25,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     text = BRIDGE.read_text(encoding="utf-8")
     assert f"**{EXPECTED_HUB_DISCOVER_SHIP_SKETCHES}**" in text
     assert f"**{EXPECTED_PORTABLE_DISCOVER_IMPORTERS}**" in text
-    assert "**13**" not in text
+    assert "**33** offline" not in text
     assert "examples/receipts/" in text
     assert "resolvelab-discover-import" in text
     assert "tracely-discover-import" in text
@@ -37,10 +37,11 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "kitaru-discover-import" in text
     assert "vercel-agent-eval-discover-import" in text
     assert "parsebench-discover-import" in text
+    assert "strands-eval-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**25** trend" in text
+    assert "**26** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 

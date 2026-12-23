@@ -42,5 +42,5 @@ test "$("$PY" -c "import json; print(json.load(open('/tmp/rsi-round-hold-receipt
 "$PY" -m rsi_lab gate-index examples/capability_index/sketch.json > /tmp/rsi-index-receipt.json
 "$PY" -m rsi_lab validate-receipt /tmp/rsi-index-receipt.json
 "$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-index-receipt.json').read_text()); b=json.loads(Path('examples/receipts/index-capability-sketch-golden.json').read_text()); assert a==b, (a,b)"
-"$PY" -m pytest -q
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 "$PY" -m pytest -q
 echo "weekly_tick ok"
