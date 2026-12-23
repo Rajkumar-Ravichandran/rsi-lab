@@ -72,6 +72,7 @@ jobs:
             examples/futureagi/hold-sketch.json
             examples/langfuse/hold-sketch.json
             examples/opik/hold-sketch.json
+            examples/langwatch/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
