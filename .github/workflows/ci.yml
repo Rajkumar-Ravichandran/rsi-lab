@@ -33,6 +33,7 @@ jobs:
             examples/agent-eval-contract/hold-sketch.json
             examples/tool-eval-bench/hold-sketch.json
             examples/waza/hold-sketch.json
+            examples/kitaru/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
