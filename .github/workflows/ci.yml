@@ -75,6 +75,7 @@ jobs:
             examples/langwatch/hold-sketch.json
             examples/phoenix/hold-sketch.json
             examples/deepeval/hold-sketch.json
+            examples/trulens/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
