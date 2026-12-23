@@ -13,7 +13,7 @@ fi
 "$PY" -m rsi_lab validate-receipt /tmp/rsi-round-receipt.json
 "$PY" -m rsi_lab gate-round examples/rounds/week-sketch-eval-hold.json > /tmp/rsi-round-hold-receipt.json
 "$PY" -m rsi_lab validate-receipt /tmp/rsi-round-hold-receipt.json
-test "$(python3 -c "import json; print(json.load(open('/tmp/rsi-round-hold-receipt.json'))['decision'])")" = hold
+test "$("$PY" -c "import json; print(json.load(open('/tmp/rsi-round-hold-receipt.json'))['decision'])")" = hold
 "$PY" -m rsi_lab validate-chain examples/chain
 "$PY" -m rsi_lab export-verdict examples/chain/2026-W11-continue.json --out /tmp/rsi-export.json
 "$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-export.json').read_text()); b=json.loads(Path('examples/exports/verdict-from-chain-golden.json').read_text()); assert a==b, (a,b)"
