@@ -99,3 +99,4 @@ run_hub_sketch "$TB/examples/laminar/hold-sketch.json" laminar-discover-import h
 run_hub_sketch "$TB/examples/helicone/hold-sketch.json" helicone-discover-import hold helicone-hold
 run_hub_sketch "$TB/examples/autoevals/hold-sketch.json" autoevals-discover-import hold autoevals-hold
 run_hub_sketch "$TB/examples/langsmith/hold-sketch.json" langsmith-discover-import hold langsmith-hold
+run_hub_sketch "$TB/examples/ragas/hold-sketch.json" ragas-discover-import hold ragas-hold
