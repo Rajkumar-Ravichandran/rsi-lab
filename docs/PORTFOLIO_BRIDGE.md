@@ -15,7 +15,7 @@ For **hold** path, use a round with failing required evaluators (see `examples/r
 
 ## Hub compose
 
-Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**).
+Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**). Hub manifest: **13** pinned sketches (incl. claw-eval Pass^3 via `compose_claw_eval_discover_stack`).
 
 ## Practice vs benchmark
 
