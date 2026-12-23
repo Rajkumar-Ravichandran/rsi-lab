@@ -78,6 +78,7 @@ jobs:
             examples/trulens/hold-sketch.json
             examples/openlit/hold-sketch.json
             examples/mlflow/hold-sketch.json
+            examples/laminar/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
