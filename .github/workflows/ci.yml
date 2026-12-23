@@ -50,6 +50,7 @@ jobs:
             examples/kevlar/hold-sketch.json
             examples/agent-eval-loop/hold-sketch.json
             examples/adr-bench-run/hold-sketch.json
+            examples/aicgseceval/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:

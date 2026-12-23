@@ -67,3 +67,4 @@ run_hub_sketch "$TB/examples/adr-detector/hold-sketch.json" adr-detector-discove
 run_hub_sketch "$TB/examples/kevlar/hold-sketch.json" kevlar-discover-import hold kevlar-hold
 run_hub_sketch "$TB/examples/agent-eval-loop/hold-sketch.json" agent-eval-loop-discover-import hold agent-eval-loop-hold
 run_hub_sketch "$TB/examples/adr-bench-run/hold-sketch.json" adr-bench-run-discover-import hold adr-bench-run-hold
+run_hub_sketch "$TB/examples/aicgseceval/hold-sketch.json" aicgseceval-discover-import hold aicgseceval-hold
