@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from .export import export_eval_verdict
+from .portable_validate import validate_harness_eval_verdict_file
 from .index_gate import gate_capability_index
 from .index_load import load_capability_index
 from .retention import load_rounds_from_dir, validate_chain
@@ -58,6 +59,21 @@ def _cmd_export_verdict(args: argparse.Namespace) -> int:
     return 0
 
 
+def _cmd_validate_export(args: argparse.Namespace) -> int:
+    doc = validate_harness_eval_verdict_file(Path(args.path))
+    print(
+        json.dumps(
+            {
+                "status": "ok",
+                "run_id": doc["run_id"],
+                "task_id": doc["task_id"],
+                "total_evaluators": doc["summary"]["total_evaluators"],
+            }
+        )
+    )
+    return 0
+
+
 def _cmd_validate_chain(args: argparse.Namespace) -> int:
     directory = Path(args.directory)
     rounds = load_rounds_from_dir(directory)
@@ -98,6 +114,13 @@ def main(argv: list[str] | None = None) -> int:
     p_ex.add_argument("path", help="round JSON path")
     p_ex.add_argument("--out", type=Path, help="write export JSON (default stdout)")
     p_ex.set_defaults(func=_cmd_export_verdict)
+
+    p_vx = sub.add_parser(
+        "validate-export",
+        help="validate portable harness eval verdict JSON against schemas/",
+    )
+    p_vx.add_argument("path", help="exported portable verdict JSON")
+    p_vx.set_defaults(func=_cmd_validate_export)
 
     p_chain = sub.add_parser(
         "validate-chain",

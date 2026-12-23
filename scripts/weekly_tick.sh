@@ -6,7 +6,7 @@ cd "$ROOT"
 export PYTHONPATH="$ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
 PY="${PY:-python3}"
 if ! command -v pytest >/dev/null 2>&1; then
-  "$PY" -m pip install -q -e ".[dev]"
+  "$PY" -m pip install -q -e ".[dev]" 2>/dev/null || true
 fi
 "$PY" -m rsi_lab validate-round examples/rounds/week-sketch-complete.json
 "$PY" -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
@@ -16,6 +16,8 @@ fi
 "$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-export.json').read_text()); b=json.loads(Path('examples/exports/verdict-from-chain-golden.json').read_text()); assert a==b, (a,b)"
 "$PY" -m rsi_lab export-verdict examples/rounds/week-sketch-eval-hold.json --out /tmp/rsi-export-hold.json
 "$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-export-hold.json').read_text()); b=json.loads(Path('examples/exports/verdict-eval-hold-golden.json').read_text()); assert a==b"
+"$PY" -m rsi_lab validate-export /tmp/rsi-export.json
+"$PY" -m rsi_lab validate-export /tmp/rsi-export-hold.json
 "$PY" -m rsi_lab gate-index examples/capability_index/sketch.json
 "$PY" -m pytest -q
 echo "weekly_tick ok"
