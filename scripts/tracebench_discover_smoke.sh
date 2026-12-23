@@ -91,4 +91,6 @@ run_hub_sketch "$TB/examples/langfuse/hold-sketch.json" langfuse-discover-import
 run_hub_sketch "$TB/examples/opik/hold-sketch.json" opik-discover-import hold opik-hold
 run_hub_sketch "$TB/examples/langwatch/hold-sketch.json" langwatch-discover-import hold langwatch-hold
 run_hub_sketch "$TB/examples/phoenix/hold-sketch.json" phoenix-discover-import hold phoenix-hold
-run_hub_sketch "$TB/examples/deepeval/hold-sketch.json" deepeval-discover-import hold deepeval-holdrun_hub_sketch "$TB/examples/trulens/hold-sketch.json" trulens-discover-import hold trulens-hold
+run_hub_sketch "$TB/examples/deepeval/hold-sketch.json" deepeval-discover-import hold deepeval-hold
+run_hub_sketch "$TB/examples/trulens/hold-sketch.json" trulens-discover-import hold trulens-hold
+run_hub_sketch "$TB/examples/openlit/hold-sketch.json" openlit-discover-import hold openlit-hold
