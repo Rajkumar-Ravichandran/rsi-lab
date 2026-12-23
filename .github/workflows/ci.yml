@@ -81,6 +81,7 @@ jobs:
             examples/laminar/hold-sketch.json
             examples/helicone/hold-sketch.json
             examples/autoevals/hold-sketch.json
+            examples/langsmith/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
