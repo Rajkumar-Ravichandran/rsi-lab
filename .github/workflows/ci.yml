@@ -95,6 +95,7 @@ jobs:
             examples/openai-evals/hold-sketch.json
             examples/lm-eval-harness/hold-sketch.json
             examples/evalscope/hold-sketch.json
+            examples/routellm/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:

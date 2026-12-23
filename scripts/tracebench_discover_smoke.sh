@@ -112,3 +112,4 @@ run_hub_sketch "$TB/examples/evidently/hold-sketch.json" evidently-discover-impo
 run_hub_sketch "$TB/examples/openai-evals/hold-sketch.json" openai-evals-discover-import hold openai-evals-hold
 run_hub_sketch "$TB/examples/lm-eval-harness/hold-sketch.json" lm-eval-harness-discover-import hold lm-eval-harness-hold
 run_hub_sketch "$TB/examples/evalscope/hold-sketch.json" evalscope-discover-import hold evalscope-hold
+run_hub_sketch "$TB/examples/routellm/hold-sketch.json" routellm-discover-import hold routellm-hold
