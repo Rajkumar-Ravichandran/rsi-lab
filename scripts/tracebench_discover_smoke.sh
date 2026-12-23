@@ -114,3 +114,4 @@ run_hub_sketch "$TB/examples/lm-eval-harness/hold-sketch.json" lm-eval-harness-d
 run_hub_sketch "$TB/examples/evalscope/hold-sketch.json" evalscope-discover-import hold evalscope-hold
 run_hub_sketch "$TB/examples/routellm/hold-sketch.json" routellm-discover-import hold routellm-hold
 run_hub_sketch "$TB/examples/ragaai-catalyst/hold-sketch.json" ragaai-catalyst-discover-import hold ragaai-catalyst-hold
+run_hub_sketch "$TB/examples/agno/hold-sketch.json" agno-discover-import hold agno-hold
