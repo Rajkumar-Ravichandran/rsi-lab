@@ -46,6 +46,7 @@ jobs:
             examples/agentdojo/hold-sketch.json
             examples/pinchbench/hold-sketch.json
             examples/seclaw/hold-sketch.json
+            examples/adr-detector/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
