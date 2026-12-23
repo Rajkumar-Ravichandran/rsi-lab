@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 90
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 91
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 88
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 89
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 223
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 226
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -90,6 +90,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "weave-discover-import" in text
     assert "litellm-discover-import" in text
     assert "garak-discover-import" in text
+    assert "evidently-discover-import" in text
     assert "agenta-discover-import" in text
     assert "portkey-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
