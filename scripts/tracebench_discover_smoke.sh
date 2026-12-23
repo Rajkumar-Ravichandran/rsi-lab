@@ -79,3 +79,4 @@ run_hub_sketch "$TB/examples/traceroot/hold-sketch.json" traceroot-discover-impo
 run_hub_sketch "$TB/examples/agentstrace/hold-sketch.json" agentstrace-discover-import hold agentstrace-hold
 run_hub_sketch "$TB/examples/agentrail/hold-sketch.json" agentrail-discover-import hold agentrail-hold
 run_hub_sketch "$TB/examples/noca/hold-sketch.json" noca-discover-import hold noca-hold
+run_hub_sketch "$TB/examples/harness2/hold-sketch.json" harness2-discover-import hold harness2-hold
