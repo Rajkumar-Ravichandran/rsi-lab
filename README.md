@@ -57,6 +57,9 @@ TRACEBENCH_ROOT=../TraceBench ./scripts/check.sh
 | `validate-export` | Portable JSON vs `schemas/harness_eval_verdict_portable.v1.json` |
 | `validate-chain` | Multi-week `parent_run_id` integrity |
 | `validate-index` / `gate-index` | Capability snapshots |
+| `validate-receipt` | Gate receipt JSON (`schemas/gate_receipt.v1.json`) |
+
+Stable gate receipts for integrators live in `examples/receipts/` (round + index goldens).
 
 ## Docs
 

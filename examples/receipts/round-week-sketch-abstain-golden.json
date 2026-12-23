@@ -1,0 +1,9 @@
+{
+  "decision": "abstain_review",
+  "passed": false,
+  "reasons": [
+    "capability_delta.evidence_url missing; claim-only round"
+  ],
+  "week": "2026-W03",
+  "run_id": "sketch-abstain-v1"
+}
