@@ -51,3 +51,4 @@ run_hub_sketch "$TB/examples/agent-eval-contract/hold-sketch.json" aec-discover-
 run_hub_sketch "$TB/examples/tool-eval-bench/hold-sketch.json" teb-discover-import hold teb-hold
 run_hub_sketch "$TB/examples/waza/hold-sketch.json" waza-discover-import hold waza-hold
 run_hub_sketch "$TB/examples/kitaru/hold-sketch.json" kitaru-discover-import hold kitaru-hold
+run_hub_sketch "$TB/examples/vercel-agent-eval/hold-sketch.json" vercel-agent-eval-discover-import hold vercel-agent-eval-hold
