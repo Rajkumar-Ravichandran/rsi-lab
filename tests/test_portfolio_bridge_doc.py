@@ -25,6 +25,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert f"**{EXPECTED_PORTABLE_DISCOVER_IMPORTERS}**" in text
     assert "**13**" not in text
     assert "examples/receipts/" in text
+    assert "resolvelab-discover-import" in text
 
 
 @pytest.mark.skipif(not MANIFEST.is_file(), reason="agent-evals-lab manifest missing")
