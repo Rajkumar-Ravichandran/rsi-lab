@@ -36,4 +36,5 @@ Both can run on the same exported verdict file when evidence and eval status ali
 |-------|-----|-------------------|
 | ResolveLab fault desks | `resolvelab-discover-import` | `failure_category=false_success` → same **hold** story as `week-sketch-eval-hold` + ds-decision abstain discover |
 | Tracely regression gate | `tracely-discover-import` | promoted-case **FAIL** rows → **hold** alongside harness-eval verdict exports |
+| TraceRecheck release manifest | `tracerecheck-discover-import` | agent claimed version ≠ build manifest → **hold** on release-claim audits |
 | EvalView golden diff | `evalview-discover-import` | `TOOLS_CHANGED` / **REGRESSION** rows → **hold** when pairing harness receipts with UI or analytics agents |
