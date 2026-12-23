@@ -29,3 +29,9 @@ Portfolio verifier: `agent-evals-lab/scripts/verify_discover_ship_sketches.py` â
 | TraceBench `discover-ship-gate` | Portfolio RELAI discover audit |
 
 Both can run on the same exported verdict file when evidence and eval status align.
+
+## Related portable gates (portfolio)
+
+| Trend | CLI | Pair with rsi-lab |
+|-------|-----|-------------------|
+| ResolveLab fault desks | `resolvelab-discover-import` | `failure_category=false_success` â†’ same **hold** story as `week-sketch-eval-hold` + ds-decision abstain discover |
