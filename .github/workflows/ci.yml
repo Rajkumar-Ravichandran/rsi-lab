@@ -83,6 +83,7 @@ jobs:
             examples/autoevals/hold-sketch.json
             examples/langsmith/hold-sketch.json
             examples/ragas/hold-sketch.json
+            examples/promptfoo/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
