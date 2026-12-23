@@ -1,42 +1,68 @@
 # rsi-lab
 
-**Checkable harness RSI for builders** — weekly improvement rounds, weak-link decisions, and practice gates (`ship` / `hold` / `abstain_review`).
+**Checkable harness RSI for builders** — multi-week practice rounds, retention chains, declarative eval exports, and gates (`ship` / `hold` / `abstain_review`).
 
-This repository ships **schemas, validators, and gates** for human+agent improvement cycles. It is not a paper index, benchmark runner, or model-training stack.
+This is a **practice and verification layer**, not a paper index, training stack, or sandbox runner. Design ideas from the wider RSI ecosystem are reimplemented here as original schemas and tooling (no third-party catalog code).
+
+## What you get
+
+| Component | Role |
+|-----------|------|
+| **Week rounds** | Five deliverables + optional `eval_verdict` and `retention` |
+| **Retention chains** | `parent_run_id` + week ordering validation |
+| **Eval export** | Portable verdict JSON for downstream discover pipelines |
+| **Capability index** | Monthly metrics with verifier commands |
+| **Gates** | pytest-backed rules with sketch fixtures |
+
+## Architecture
+
+```mermaid
+flowchart LR
+  subgraph week [Practice round]
+    CAP[capability_delta]
+    AST[durable_asset]
+    AUTO[automation_delta]
+    WK[weak_link]
+    EV[eval_verdict optional]
+    RET[retention optional]
+  end
+  CAP --> GATE[gate-round]
+  AST --> GATE
+  AUTO --> GATE
+  WK --> GATE
+  EV --> GATE
+  EV --> EXP[export-verdict]
+  RET --> CHAIN[validate-chain]
+  EXP --> PORT[portable verdict JSON]
+  INDEX[capability_index] --> IG[gate-index]
+```
 
 ## Quick start
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -q
-python -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
+./scripts/weekly_tick.sh
 ```
-
-## Weekly rhythm (five deliverables)
-
-| # | Field | Intent |
-|---|--------|--------|
-| 1 | `capability_delta` | One demonstrable upgrade with checkable evidence |
-| 2 | `durable_asset` | Reusable note, module, or doc path |
-| 3 | `automation_delta` | Template, script, or check that shortens the next cycle |
-| 4 | `weak_link` | Strategy / taste / integration — requires `decision` + `falsifier` to ship |
-| 5 | Monthly | Capability index snapshot (`examples/capability_index/`) with verifier commands |
-
-Private week logs can live outside this repo; only **sketch fixtures** are checked in here.
 
 ## CLI
 
-- `rsi-lab validate-round <path>` — structural validation  
-- `rsi-lab gate-round <path>` — practice gate (exit 0 only on `ship`)  
-- `rsi-lab validate-index <path>` — capability index snapshot  
+| Command | Purpose |
+|---------|---------|
+| `validate-round` | Structural validation |
+| `gate-round` | Practice ship gate |
+| `export-verdict` | `eval_verdict` → portable JSON |
+| `validate-chain` | Multi-week `parent_run_id` integrity |
+| `validate-index` / `gate-index` | Capability snapshots |
 
-## Layout
+## Docs
 
-- `src/rsi_lab/` — loaders and gate logic  
-- `schemas/` — JSON Schema for round and index documents  
-- `examples/rounds/` — complete, incomplete, and abstain sketch rounds  
-- `docs/` — phases and theory mapping  
+- [LIFECYCLE.md](docs/LIFECYCLE.md) — phases, retention, eval export
+- [GATE_RULES.md](docs/GATE_RULES.md) — decision table
+- [PHASES.md](docs/PHASES.md) — delivery roadmap
+- [TRACE_BRIDGE.md](docs/TRACE_BRIDGE.md) — portfolio discover handoff
+
+Private week logs stay outside this repo; **examples/** are CI fixtures only.
 
 ## License
 

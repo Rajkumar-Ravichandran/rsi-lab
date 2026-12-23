@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "week": "2026-W04",
+  "run_id": "sketch-eval-hold-v1",
+  "cycle_phase": "evaluate",
+  "capability_delta": {
+    "claim": "Practice rhythm complete but harness eval regressed.",
+    "evidence_url": "https://example.com/evidence/eval-hold",
+    "evidence_kind": "pr"
+  },
+  "durable_asset": {
+    "uri": "examples/rounds/week-sketch-eval-hold.json",
+    "summary": "Fixture: eval_verdict failure forces hold."
+  },
+  "automation_delta": {
+    "artifact": "rsi-lab export-verdict",
+    "shortens": "Exports portable verdict JSON for downstream discover pipelines."
+  },
+  "weak_link": {
+    "question": "Should practice ship when evaluators fail?",
+    "decision": "Never ship the week when required evaluators fail; fix or document waiver in weak_link.",
+    "falsifier": "Removing eval_verdict from this fixture would incorrectly allow ship despite failed checks."
+  },
+  "eval_verdict": {
+    "task_id": "login-regression-suite",
+    "target_label": "agent/candidate-week-04",
+    "evaluator_results": [
+      {
+        "evaluator_id": "unit-tests",
+        "status": "pass",
+        "required": true
+      },
+      {
+        "evaluator_id": "lint-clean",
+        "status": "fail",
+        "required": true,
+        "explain": "new warning in auth module"
+      }
+    ]
+  }
+}

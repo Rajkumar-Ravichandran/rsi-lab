@@ -22,7 +22,7 @@ def test_load_complete_round() -> None:
 def test_load_capability_index_sketch() -> None:
     raw = json.loads((ROOT / "examples/capability_index/sketch.json").read_text())
     doc = load_capability_index(raw)
-    assert len(doc["metrics"]) == 1
+    assert len(doc["metrics"]) == 2
 
 
 def test_invalid_week_raises() -> None:

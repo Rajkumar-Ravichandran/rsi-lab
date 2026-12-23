@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rsi-lab.local/schemas/capability_index.v1.json",
+  "title": "Capability index snapshot",
+  "type": "object",
+  "required": ["schema_version", "as_of", "metrics"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "as_of": { "type": "string", "minLength": 1 },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "verifier_command"],
+        "properties": {
+          "id": { "type": "string" },
+          "value": {},
+          "verifier_command": { "type": "string" },
+          "retire_after": { "type": "string" }
+        }
+      }
+    }
+  }
+}

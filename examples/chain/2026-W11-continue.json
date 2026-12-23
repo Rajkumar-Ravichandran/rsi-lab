@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "week": "2026-W11",
+  "run_id": "chain-continue-v1",
+  "cycle_phase": "full",
+  "capability_delta": {
+    "claim": "Child week inherits automation and promotes eval export path.",
+    "evidence_url": "examples/chain/2026-W11-continue.json",
+    "evidence_kind": "artifact"
+  },
+  "durable_asset": {
+    "uri": "schemas/harness_eval_verdict_portable.v1.json",
+    "summary": "Portable verdict schema for cross-repo discover bridges."
+  },
+  "automation_delta": {
+    "artifact": "rsi-lab export-verdict",
+    "shortens": "Emit portable verdict from eval_verdict block."
+  },
+  "weak_link": {
+    "question": "What must carry across weeks?",
+    "decision": "Promote durable assets explicitly; list inherited automation in retention.",
+    "falsifier": "If parent_run_id is wrong, validate-chain must fail before ship."
+  },
+  "retention": {
+    "parent_run_id": "chain-seed-v1",
+    "promoted_assets": ["schemas/harness_eval_verdict_portable.v1.json"],
+    "automation_inherited": ["scripts/weekly_tick.sh"]
+  },
+  "eval_verdict": {
+    "task_id": "chain-smoke-task",
+    "target_label": "agent/chain-continue",
+    "evaluator_results": [
+      {
+        "evaluator_id": "pytest-green",
+        "status": "pass",
+        "required": true
+      }
+    ]
+  },
+  "learned": [
+    "Retention parent pointer validated against prior run_id in chain directory."
+  ]
+}

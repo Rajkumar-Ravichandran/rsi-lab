@@ -1,0 +1,20 @@
+{
+  "evaluator_results": [
+    {
+      "evaluator_id": "pytest-green",
+      "required": true,
+      "status": "pass"
+    }
+  ],
+  "run_id": "chain-continue-v1",
+  "schema_version": 1,
+  "summary": {
+    "errors": 0,
+    "failed": 0,
+    "inconclusive": 0,
+    "passed": 1,
+    "total_evaluators": 1
+  },
+  "target_label": "agent/chain-continue",
+  "task_id": "chain-smoke-task"
+}

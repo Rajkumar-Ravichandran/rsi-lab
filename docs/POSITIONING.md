@@ -2,7 +2,7 @@
 
 **rsi-lab** occupies the **practice** layer of recursive self-improvement:
 
-- **In scope:** Documented weekly rounds, falsifiable weak-link blocks, automation artifacts, local gates with pytest, and versioned capability index snapshots.
+- **In scope:** Multi-week retention chains, declarative `eval_verdict` blocks with portable export, documented weekly rounds, falsifiable weak-link blocks, automation artifacts, local gates with pytest, and versioned capability index snapshots.
 - **Out of scope:** Curated bibliographies, sandbox benchmark harnesses, world-model training loops, and undocumented “vibes” progress.
 
 Design principles:

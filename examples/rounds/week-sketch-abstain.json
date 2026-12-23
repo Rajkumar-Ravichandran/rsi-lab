@@ -15,7 +15,7 @@
   },
   "weak_link": {
     "question": "When is abstain_review appropriate?",
-    "decision": "When structure is valid but evidence is missing.",
-    "falsifier": "If evidence_url is added, decision must upgrade to ship or hold on other grounds."
+    "decision": "When structure is valid but capability evidence is still missing.",
+    "falsifier": "If evidence_url is added without fixing other gaps, gate must reach ship or hold explicitly."
   }
 }

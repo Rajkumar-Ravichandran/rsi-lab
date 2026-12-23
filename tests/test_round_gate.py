@@ -31,3 +31,9 @@ def test_claim_only_abstain_review() -> None:
     receipt = gate_round(_load("week-sketch-abstain.json"))
     assert receipt["decision"] == "abstain_review"
     assert receipt["passed"] is False
+
+
+def test_eval_verdict_forces_hold() -> None:
+    receipt = gate_round(_load("week-sketch-eval-hold.json"))
+    assert receipt["decision"] == "hold"
+    assert receipt.get("eval_gate") == "hold"

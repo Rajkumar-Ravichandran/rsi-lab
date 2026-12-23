@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "week": "2026-W10",
+  "run_id": "chain-seed-v1",
+  "cycle_phase": "retain",
+  "capability_delta": {
+    "claim": "Seed week establishes automation baseline for chain validation.",
+    "evidence_url": "examples/chain/2026-W10-seed.json",
+    "evidence_kind": "artifact"
+  },
+  "durable_asset": {
+    "uri": "docs/LIFECYCLE.md",
+    "summary": "Lifecycle doc promoted from draft to canonical."
+  },
+  "automation_delta": {
+    "artifact": "scripts/weekly_tick.sh",
+    "shortens": "Validates retention chain directory."
+  },
+  "weak_link": {
+    "question": "How do we prevent broken parent pointers?",
+    "decision": "validate-chain enforces parent_run_id and week ordering.",
+    "falsifier": "A child week cannot point to a parent with the same or later ISO week."
+  },
+  "retention": {
+    "promoted_assets": ["docs/LIFECYCLE.md"],
+    "automation_inherited": []
+  }
+}

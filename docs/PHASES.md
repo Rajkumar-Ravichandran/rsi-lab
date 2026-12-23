@@ -1,10 +1,14 @@
 # Execution phases
 
-## Phase 1 (current)
+## Phase 1 (complete)
 
-MVP: round schema v1, CLI, pytest, GitHub Actions. Sketch examples only.
+Round schema v1, gates, pytest, CI, sketch examples.
 
-**Exit:** `gate-round examples/rounds/week-sketch-complete.json` → `ship`.
+## Phase 2 (current)
+
+Retention chains, `eval_verdict` + `export-verdict`, index gate, lifecycle docs, `weekly_tick` integration test.
+
+**Exit:** `./scripts/weekly_tick.sh` green; export golden matches chain fixture.
 
 ## Phase 2
 

@@ -1,10 +1,19 @@
 #!/usr/bin/env bash
-# Validate sketch rounds and run unit tests (no network).
+# Full local gate: rounds, chain, index, export golden path.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-pip install -q -e ".[dev]"
-python -m rsi_lab validate-round examples/rounds/week-sketch-complete.json
-python -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
-pytest -q
+export PYTHONPATH="$ROOT/src${PYTHONPATH:+:$PYTHONPATH}"
+PY="${PY:-python3}"
+if ! command -v pytest >/dev/null 2>&1; then
+  "$PY" -m pip install -q -e ".[dev]"
+fi
+"$PY" -m rsi_lab validate-round examples/rounds/week-sketch-complete.json
+"$PY" -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
+"$PY" -m rsi_lab gate-round examples/rounds/week-sketch-eval-hold.json && exit 1 || true
+"$PY" -m rsi_lab validate-chain examples/chain
+"$PY" -m rsi_lab export-verdict examples/chain/2026-W11-continue.json --out /tmp/rsi-export.json
+"$PY" -c "import json; from pathlib import Path; a=json.loads(Path('/tmp/rsi-export.json').read_text()); b=json.loads(Path('examples/exports/verdict-from-chain-golden.json').read_text()); assert a==b, (a,b)"
+"$PY" -m rsi_lab gate-index examples/capability_index/sketch.json
+"$PY" -m pytest -q
 echo "weekly_tick ok"

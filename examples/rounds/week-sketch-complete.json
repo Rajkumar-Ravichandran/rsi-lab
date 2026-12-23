@@ -2,22 +2,26 @@
   "schema_version": 1,
   "week": "2026-W01",
   "run_id": "sketch-complete-v1",
+  "cycle_phase": "full",
   "capability_delta": {
-    "claim": "Round gate CLI validates and ships a complete practice week.",
+    "claim": "Round gate CLI validates and ships a complete practice week with retention metadata.",
     "evidence_url": "https://example.com/evidence/sketch-complete",
     "evidence_kind": "demo"
   },
   "durable_asset": {
-    "uri": "docs/PHASES.md",
-    "summary": "Phase plan for checkable harness RSI tooling."
+    "uri": "docs/LIFECYCLE.md",
+    "summary": "Documented propose→execute→evaluate→retain mapping for practice rounds."
   },
   "automation_delta": {
     "artifact": "scripts/weekly_tick.sh",
-    "shortens": "Validates the latest example round in CI-sized local checks."
+    "shortens": "One command validates rounds, index, retention chain, and exports."
   },
   "weak_link": {
     "question": "What fails if we optimize gate pass rate without falsifiers?",
-    "decision": "Require weak_link.falsifier on every ship decision.",
-    "falsifier": "A round with empty falsifier must never receive ship."
-  }
+    "decision": "Require weak_link.falsifier on every ship decision before any automation merge.",
+    "falsifier": "If falsifier is removed or shortened below minimum length, gate-round must return hold."
+  },
+  "learned": [
+    "Eval verdict blocks are optional but block ship when required gates fail."
+  ]
 }
