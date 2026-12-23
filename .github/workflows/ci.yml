@@ -77,6 +77,7 @@ jobs:
             examples/deepeval/hold-sketch.json
             examples/trulens/hold-sketch.json
             examples/openlit/hold-sketch.json
+            examples/mlflow/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
