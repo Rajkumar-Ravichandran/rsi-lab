@@ -75,3 +75,4 @@ run_hub_sketch "$TB/examples/nemogym/hold-sketch.json" nemogym-discover-import h
 run_hub_sketch "$TB/examples/agentenv/hold-sketch.json" agentenv-discover-import hold agentenv-hold
 run_hub_sketch "$TB/examples/clawbench/hold-sketch.json" clawbench-discover-import hold clawbench-hold
 run_hub_sketch "$TB/examples/pandaprobe/hold-sketch.json" pandaprobe-discover-import hold pandaprobe-hold
+run_hub_sketch "$TB/examples/traceroot/hold-sketch.json" traceroot-discover-import hold traceroot-hold

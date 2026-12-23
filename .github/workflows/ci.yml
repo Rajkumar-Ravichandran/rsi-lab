@@ -58,6 +58,7 @@ jobs:
             examples/agentenv/hold-sketch.json
             examples/clawbench/hold-sketch.json
             examples/pandaprobe/hold-sketch.json
+            examples/traceroot/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
