@@ -69,3 +69,4 @@ run_hub_sketch "$TB/examples/agent-eval-loop/hold-sketch.json" agent-eval-loop-d
 run_hub_sketch "$TB/examples/adr-bench-run/hold-sketch.json" adr-bench-run-discover-import hold adr-bench-run-hold
 run_hub_sketch "$TB/examples/aicgseceval/hold-sketch.json" aicgseceval-discover-import hold aicgseceval-hold
 run_hub_sketch "$TB/examples/cyberplayground/hold-sketch.json" cyberplayground-discover-import hold cyberplayground-hold
+run_hub_sketch "$TB/examples/cyberplayground-web/hold-sketch.json" cyberplayground-web-discover-import hold cyberplayground-web-hold
