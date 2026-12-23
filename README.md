@@ -54,6 +54,7 @@ TRACEBENCH_ROOT=../TraceBench ./scripts/check.sh
 | `validate-round` | Structural validation |
 | `gate-round` | Practice ship gate |
 | `export-verdict` | `eval_verdict` → portable JSON |
+| `validate-export` | Portable JSON vs `schemas/harness_eval_verdict_portable.v1.json` |
 | `validate-chain` | Multi-week `parent_run_id` integrity |
 | `validate-index` / `gate-index` | Capability snapshots |
 
