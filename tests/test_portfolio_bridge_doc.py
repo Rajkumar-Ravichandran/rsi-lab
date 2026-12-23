@@ -12,6 +12,8 @@ import pytest
 EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 28
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
 EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 26
+EXPECTED_HUB_GOAL_VERIFY_PYTEST = 11
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 37
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -28,6 +30,11 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "resolvelab-discover-import" in text
     assert "tracely-discover-import" in text
     assert "evalview-discover-import" in text
+    assert "portfolio_goal_verify.sh" in text
+    assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
+    assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
+    assert "**4** portfolio" in text or "18+4" in text
+    assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
 
 @pytest.mark.skipif(not MANIFEST.is_file(), reason="agent-evals-lab manifest missing")
