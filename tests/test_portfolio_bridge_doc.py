@@ -31,10 +31,13 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "tracely-discover-import" in text
     assert "tracerecheck-discover-import" in text
     assert "evalview-discover-import" in text
+    assert "aec-discover-import" in text
+    assert "teb-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**4** portfolio" in text or "18+4" in text or "19+4" in text
+    assert "**21** trend" in text
+    assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
 
