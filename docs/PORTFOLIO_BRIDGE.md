@@ -19,7 +19,7 @@ Gate receipt goldens for integrators: `examples/receipts/` (`validate-receipt`, 
 
 Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**).
 
-Portfolio verifier: `agent-evals-lab/scripts/portfolio_goal_verify.sh` — **30** manifest sketches (`verify_discover_ship_sketches.py`), **12** pytest crosswalk cases (19+4 compose guides + manifest index contract), owners [`DISCOVER_SHIP_MANIFEST_INDEX.md`](https://github.com/Rajkumar-Ravichandran/agent-evals-lab/blob/main/integrations/DISCOVER_SHIP_MANIFEST_INDEX.md). TraceBench portable-discover smoke: **28** offline `*-discover-import` rows; integration-doc crosswalk: **41** unittest methods (`tests/test_integrations_doc_importer_count.EXPECTED_INTEGRATION_DOC_TEST_METHODS`).
+Portfolio verifier: `agent-evals-lab/scripts/portfolio_goal_verify.sh` — **30** manifest sketches (`verify_discover_ship_sketches.py`), **12** pytest crosswalk cases (19+4 compose guides + manifest index contract), owners [`DISCOVER_SHIP_MANIFEST_INDEX.md`](https://github.com/Rajkumar-Ravichandran/agent-evals-lab/blob/main/integrations/DISCOVER_SHIP_MANIFEST_INDEX.md). TraceBench portable-discover smoke: **28** offline `*-discover-import` rows; integration-doc crosswalk: **43** unittest methods (`tests/test_integrations_doc_importer_count.EXPECTED_INTEGRATION_DOC_TEST_METHODS`).
 
 ## Practice vs benchmark
 
