@@ -76,3 +76,4 @@ run_hub_sketch "$TB/examples/agentenv/hold-sketch.json" agentenv-discover-import
 run_hub_sketch "$TB/examples/clawbench/hold-sketch.json" clawbench-discover-import hold clawbench-hold
 run_hub_sketch "$TB/examples/pandaprobe/hold-sketch.json" pandaprobe-discover-import hold pandaprobe-hold
 run_hub_sketch "$TB/examples/traceroot/hold-sketch.json" traceroot-discover-import hold traceroot-hold
+run_hub_sketch "$TB/examples/agentstrace/hold-sketch.json" agentstrace-discover-import hold agentstrace-hold
