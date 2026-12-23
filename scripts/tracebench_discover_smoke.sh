@@ -49,3 +49,4 @@ run_hub_sketch() {
 # Hub manifest pinned sketches (Dec 2025 wave)
 run_hub_sketch "$TB/examples/agent-eval-contract/hold-sketch.json" aec-discover-import hold aec-hold
 run_hub_sketch "$TB/examples/tool-eval-bench/hold-sketch.json" teb-discover-import hold teb-hold
+run_hub_sketch "$TB/examples/waza/hold-sketch.json" waza-discover-import hold waza-hold
