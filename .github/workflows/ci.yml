@@ -91,6 +91,7 @@ jobs:
             examples/garak/hold-sketch.json
             examples/portkey/hold-sketch.json
             examples/agenta/hold-sketch.json
+            examples/evidently/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:

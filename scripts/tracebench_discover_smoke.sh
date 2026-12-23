@@ -108,3 +108,4 @@ run_hub_sketch "$TB/examples/litellm/hold-sketch.json" litellm-discover-import h
 run_hub_sketch "$TB/examples/garak/hold-sketch.json" garak-discover-import hold garak-hold
 run_hub_sketch "$TB/examples/portkey/hold-sketch.json" portkey-discover-import hold portkey-hold
 run_hub_sketch "$TB/examples/agenta/hold-sketch.json" agenta-discover-import hold agenta-hold
+run_hub_sketch "$TB/examples/evidently/hold-sketch.json" evidently-discover-import hold evidently-hold
