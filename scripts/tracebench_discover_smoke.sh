@@ -87,3 +87,4 @@ run_hub_sketch "$TB/examples/mlebench/hold-sketch.json" mlebench-discover-import
 run_hub_sketch "$TB/examples/verifiers/hold-sketch.json" verifiers-discover-import hold verifiers-hold
 run_hub_sketch "$TB/examples/giskard/hold-sketch.json" giskard-discover-import hold giskard-hold
 run_hub_sketch "$TB/examples/futureagi/hold-sketch.json" futureagi-discover-import hold futureagi-hold
+run_hub_sketch "$TB/examples/langfuse/hold-sketch.json" langfuse-discover-import hold langfuse-hold

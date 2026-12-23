@@ -59,6 +59,18 @@ jobs:
             examples/clawbench/hold-sketch.json
             examples/pandaprobe/hold-sketch.json
             examples/traceroot/hold-sketch.json
+            examples/agentstrace/hold-sketch.json
+            examples/agentrail/hold-sketch.json
+            examples/noca/hold-sketch.json
+            examples/harness2/hold-sketch.json
+            examples/shannon/hold-sketch.json
+            examples/websitebench/hold-sketch.json
+            examples/ifixai/hold-sketch.json
+            examples/mlebench/hold-sketch.json
+            examples/verifiers/hold-sketch.json
+            examples/giskard/hold-sketch.json
+            examples/futureagi/hold-sketch.json
+            examples/langfuse/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
