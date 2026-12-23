@@ -90,3 +90,4 @@ run_hub_sketch "$TB/examples/futureagi/hold-sketch.json" futureagi-discover-impo
 run_hub_sketch "$TB/examples/langfuse/hold-sketch.json" langfuse-discover-import hold langfuse-hold
 run_hub_sketch "$TB/examples/opik/hold-sketch.json" opik-discover-import hold opik-hold
 run_hub_sketch "$TB/examples/langwatch/hold-sketch.json" langwatch-discover-import hold langwatch-hold
+run_hub_sketch "$TB/examples/phoenix/hold-sketch.json" phoenix-discover-import hold phoenix-hold
