@@ -1,0 +1,26 @@
+{
+  "evaluator_results": [
+    {
+      "evaluator_id": "unit-tests",
+      "required": true,
+      "status": "pass"
+    },
+    {
+      "evaluator_id": "lint-clean",
+      "explain": "new warning in auth module",
+      "required": true,
+      "status": "fail"
+    }
+  ],
+  "run_id": "sketch-eval-hold-v1",
+  "schema_version": 1,
+  "summary": {
+    "errors": 0,
+    "failed": 1,
+    "inconclusive": 0,
+    "passed": 1,
+    "total_evaluators": 2
+  },
+  "target_label": "agent/candidate-week-04",
+  "task_id": "login-regression-suite"
+}

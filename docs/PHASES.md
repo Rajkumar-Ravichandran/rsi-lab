@@ -4,20 +4,14 @@
 
 Round schema v1, gates, pytest, CI, sketch examples.
 
-## Phase 2 (current)
+## Phase 2 (complete)
 
-Retention chains, `eval_verdict` + `export-verdict`, index gate, lifecycle docs, `weekly_tick` integration test.
+Retention chains, `eval_verdict` + `export-verdict`, index gate, lifecycle docs, `weekly_tick` + export goldens (ship and hold).
 
-**Exit:** `./scripts/weekly_tick.sh` green; export golden matches chain fixture.
+## Phase 3 (complete)
 
-## Phase 2
+`scripts/tracebench_discover_smoke.sh` + CI `tracebench-bridge` job; portfolio handoff in `docs/PORTFOLIO_BRIDGE.md`.
 
-`scripts/weekly_tick.sh` in your local or agent loop; CONTRIBUTING for round fixture PRs.
+## Phase 4 (current)
 
-## Phase 3
-
-Optional bridge from benchmark summaries to external discover-audit tooling (portfolio integration).
-
-## Phase 4
-
-Ongoing gate rules and schema revisions with tests for each decision change.
+Harden fixtures (`tests/test_example_fixtures.py`), `./scripts/check.sh`, discover **ship** and **hold** contracts in pytest, gate rule changes always ship with tests.
