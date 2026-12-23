@@ -10,7 +10,7 @@ This repository ships **schemas, validators, and gates** for human+agent improve
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 pytest -q
-python -m rsi_lab.cli gate-round examples/rounds/week-sketch-complete.json
+python -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
 ```
 
 ## Weekly rhythm (five deliverables)

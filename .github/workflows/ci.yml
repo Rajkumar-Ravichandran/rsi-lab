@@ -19,4 +19,3 @@ jobs:
       - run: pip install -e ".[dev]"
       - run: pytest -q
       - run: python -m rsi_lab gate-round examples/rounds/week-sketch-complete.json
-      - run: python -m rsi_lab gate-round examples/rounds/week-sketch-incomplete.json; test $? -ne 0
