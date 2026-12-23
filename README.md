@@ -43,6 +43,8 @@ flowchart LR
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
 ./scripts/weekly_tick.sh
+# optional sibling TraceBench:
+TRACEBENCH_ROOT=../TraceBench ./scripts/check.sh
 ```
 
 ## CLI
