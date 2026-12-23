@@ -38,6 +38,7 @@ jobs:
             examples/parsebench/hold-sketch.json
             examples/strands-eval/hold-sketch.json
             examples/roller/bench-hold-sketch.json
+            examples/assert-eval/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
