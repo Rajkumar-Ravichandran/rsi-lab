@@ -9,7 +9,7 @@ export TRACEBENCH_ROOT=../TraceBench   # sibling checkout
 ./scripts/tracebench_discover_smoke.sh
 ```
 
-The smoke script also runs hub pinned sketches (`examples/agent-eval-contract/hold-sketch.json` → `aec-discover-import`, `examples/tool-eval-bench/hold-sketch.json` → `teb-discover-import`, `examples/waza/hold-sketch.json` → `waza-discover-import`, `examples/kitaru/hold-sketch.json` → `kitaru-discover-import`) and expects **hold** on each.
+The smoke script also runs hub pinned sketches (`examples/agent-eval-contract/hold-sketch.json` → `aec-discover-import`, `examples/tool-eval-bench/hold-sketch.json` → `teb-discover-import`, `examples/waza/hold-sketch.json` → `waza-discover-import`, `examples/kitaru/hold-sketch.json` → `kitaru-discover-import`, `examples/vercel-agent-eval/hold-sketch.json` → `vercel-agent-eval-discover-import`) and expects **hold** on each.
 
 Uses `examples/chain/2026-W11-continue.json` (all required evaluators **pass**) → discover **ship**.
 
@@ -21,7 +21,7 @@ Gate receipt goldens for integrators: `examples/receipts/` (`validate-receipt`, 
 
 Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**).
 
-Portfolio verifier: `agent-evals-lab/scripts/portfolio_goal_verify.sh` — **33** manifest sketches (`verify_discover_ship_sketches.py`), **12** pytest crosswalk cases (**23** trend + **4** portfolio compose guides + manifest index contract), owners [`DISCOVER_SHIP_MANIFEST_INDEX.md`](https://github.com/Rajkumar-Ravichandran/agent-evals-lab/blob/main/integrations/DISCOVER_SHIP_MANIFEST_INDEX.md). TraceBench portable-discover smoke: **31** offline `*-discover-import` rows; integration-doc crosswalk: **52** unittest methods (`tests/test_integrations_doc_importer_count.EXPECTED_INTEGRATION_DOC_TEST_METHODS`).
+Portfolio verifier: `agent-evals-lab/scripts/portfolio_goal_verify.sh` — **34** manifest sketches (`verify_discover_ship_sketches.py`), **12** pytest crosswalk cases (**24** trend + **4** portfolio compose guides + manifest index contract), owners [`DISCOVER_SHIP_MANIFEST_INDEX.md`](https://github.com/Rajkumar-Ravichandran/agent-evals-lab/blob/main/integrations/DISCOVER_SHIP_MANIFEST_INDEX.md). TraceBench portable-discover smoke: **32** offline `*-discover-import` rows; integration-doc crosswalk: **55** unittest methods (`tests/test_integrations_doc_importer_count.EXPECTED_INTEGRATION_DOC_TEST_METHODS`).
 
 ## Practice vs benchmark
 
