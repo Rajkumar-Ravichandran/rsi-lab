@@ -27,6 +27,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "examples/receipts/" in text
     assert "resolvelab-discover-import" in text
     assert "tracely-discover-import" in text
+    assert "evalview-discover-import" in text
 
 
 @pytest.mark.skipif(not MANIFEST.is_file(), reason="agent-evals-lab manifest missing")
