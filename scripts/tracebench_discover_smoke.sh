@@ -63,3 +63,4 @@ run_hub_sketch "$TB/examples/clawprobench/hold-sketch.json" clawprobench-discove
 run_hub_sketch "$TB/examples/agentdojo/hold-sketch.json" agentdojo-discover-import hold agentdojo-hold
 run_hub_sketch "$TB/examples/pinchbench/hold-sketch.json" pinchbench-discover-import hold pinchbench-hold
 run_hub_sketch "$TB/examples/seclaw/hold-sketch.json" seclaw-discover-import hold seclaw-hold
+run_hub_sketch "$TB/examples/adr-detector/hold-sketch.json" adr-detector-discover-import hold adr-detector-hold
