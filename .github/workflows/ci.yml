@@ -41,6 +41,7 @@ jobs:
             examples/assert-eval/hold-sketch.json
             examples/waku-gate/hold-sketch.json
             examples/hindsight-session/hold-sketch.json
+            examples/safelabs-eval/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
