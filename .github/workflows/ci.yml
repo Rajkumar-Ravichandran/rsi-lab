@@ -90,6 +90,7 @@ jobs:
             examples/litellm/hold-sketch.json
             examples/garak/hold-sketch.json
             examples/portkey/hold-sketch.json
+            examples/agenta/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
