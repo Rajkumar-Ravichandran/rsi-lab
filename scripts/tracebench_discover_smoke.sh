@@ -107,3 +107,4 @@ run_hub_sketch "$TB/examples/weave/hold-sketch.json" weave-discover-import hold 
 run_hub_sketch "$TB/examples/litellm/hold-sketch.json" litellm-discover-import hold litellm-hold
 run_hub_sketch "$TB/examples/garak/hold-sketch.json" garak-discover-import hold garak-hold
 run_hub_sketch "$TB/examples/portkey/hold-sketch.json" portkey-discover-import hold portkey-hold
+run_hub_sketch "$TB/examples/agenta/hold-sketch.json" agenta-discover-import hold agenta-hold
