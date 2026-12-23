@@ -85,3 +85,4 @@ run_hub_sketch "$TB/examples/websitebench/hold-sketch.json" websitebench-discove
 run_hub_sketch "$TB/examples/ifixai/hold-sketch.json" ifixai-discover-import hold ifixai-hold
 run_hub_sketch "$TB/examples/mlebench/hold-sketch.json" mlebench-discover-import hold mlebench-hold
 run_hub_sketch "$TB/examples/verifiers/hold-sketch.json" verifiers-discover-import hold verifiers-hold
+run_hub_sketch "$TB/examples/giskard/hold-sketch.json" giskard-discover-import hold giskard-hold
