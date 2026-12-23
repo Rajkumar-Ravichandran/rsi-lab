@@ -1,6 +1,6 @@
 # Discover audit bridge (Phase 3)
 
-Phase 3 may emit **portable eval summaries** compatible with downstream discover importers in your portfolio. This repo does not run sandboxes or harbor-style evaluators.
+Phase 3 may emit **portable eval summaries** (for example per-evaluator harness verdict rollups) compatible with downstream discover importers in your portfolio. This repo does not run sandboxes or shell evaluators.
 
 Planned steps:
 
