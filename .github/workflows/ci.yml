@@ -92,6 +92,7 @@ jobs:
             examples/portkey/hold-sketch.json
             examples/agenta/hold-sketch.json
             examples/evidently/hold-sketch.json
+            examples/openai-evals/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:

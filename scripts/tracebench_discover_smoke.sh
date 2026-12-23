@@ -109,3 +109,4 @@ run_hub_sketch "$TB/examples/garak/hold-sketch.json" garak-discover-import hold 
 run_hub_sketch "$TB/examples/portkey/hold-sketch.json" portkey-discover-import hold portkey-hold
 run_hub_sketch "$TB/examples/agenta/hold-sketch.json" agenta-discover-import hold agenta-hold
 run_hub_sketch "$TB/examples/evidently/hold-sketch.json" evidently-discover-import hold evidently-hold
+run_hub_sketch "$TB/examples/openai-evals/hold-sketch.json" openai-evals-discover-import hold openai-evals-hold
