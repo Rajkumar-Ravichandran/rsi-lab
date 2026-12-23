@@ -70,3 +70,4 @@ run_hub_sketch "$TB/examples/adr-bench-run/hold-sketch.json" adr-bench-run-disco
 run_hub_sketch "$TB/examples/aicgseceval/hold-sketch.json" aicgseceval-discover-import hold aicgseceval-hold
 run_hub_sketch "$TB/examples/cyberplayground/hold-sketch.json" cyberplayground-discover-import hold cyberplayground-hold
 run_hub_sketch "$TB/examples/cyberplayground-web/hold-sketch.json" cyberplayground-web-discover-import hold cyberplayground-web-hold
+run_hub_sketch "$TB/examples/skillsbench/hold-sketch.json" skillsbench-discover-import hold skillsbench-hold
