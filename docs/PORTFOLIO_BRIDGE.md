@@ -9,6 +9,8 @@ export TRACEBENCH_ROOT=../TraceBench   # sibling checkout
 ./scripts/tracebench_discover_smoke.sh
 ```
 
+The smoke script also runs hub pinned sketches (`examples/agent-eval-contract/hold-sketch.json` → `aec-discover-import`, `examples/tool-eval-bench/hold-sketch.json` → `teb-discover-import`) and expects **hold** on each.
+
 Uses `examples/chain/2026-W11-continue.json` (all required evaluators **pass**) → discover **ship**.
 
 For **hold** path, use a round with failing required evaluators (see `examples/rounds/week-sketch-eval-hold.json`) or the hub compose stack over row fixtures.

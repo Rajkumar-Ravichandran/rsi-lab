@@ -27,3 +27,25 @@ run_path() {
 
 run_path "$ROOT/examples/chain/2026-W11-continue.json" ship chain-pass
 run_path "$ROOT/examples/rounds/week-sketch-eval-hold.json" hold eval-fail
+
+run_hub_sketch() {
+  local sketch="$1"
+  local importer="$2"
+  local expect="$3"
+  local label="$4"
+  local out="/tmp/rsi-lab-discover-smoke-${label}"
+  mkdir -p "$out"
+  if [[ ! -f "$sketch" ]]; then
+    echo "tracebench_discover_smoke: missing sketch $sketch" >&2
+    exit 2
+  fi
+  export PYTHONPATH="$TB/src${PYTHONPATH:+:$PYTHONPATH}"
+  "$PY" -m tracebench "$importer" "$sketch" --json-out "$out/discover.json"
+  "$PY" -m tracebench discover-ship-gate "$out/discover.json" --json-out "$out/receipt.json" || true
+  "$PY" -c "import json; r=json.load(open('$out/receipt.json')); assert r['decision']=='$expect', r"
+  echo "tracebench_discover_smoke ok ($label → $expect)"
+}
+
+# Hub manifest pinned sketches (Dec 2025 wave)
+run_hub_sketch "$TB/examples/agent-eval-contract/hold-sketch.json" aec-discover-import hold aec-hold
+run_hub_sketch "$TB/examples/tool-eval-bench/hold-sketch.json" teb-discover-import hold teb-hold
