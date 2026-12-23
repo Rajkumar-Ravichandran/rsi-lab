@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 27
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 28
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 25
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 26
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -26,6 +26,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "**13**" not in text
     assert "examples/receipts/" in text
     assert "resolvelab-discover-import" in text
+    assert "tracely-discover-import" in text
 
 
 @pytest.mark.skipif(not MANIFEST.is_file(), reason="agent-evals-lab manifest missing")
