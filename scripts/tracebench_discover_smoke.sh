@@ -68,3 +68,4 @@ run_hub_sketch "$TB/examples/kevlar/hold-sketch.json" kevlar-discover-import hol
 run_hub_sketch "$TB/examples/agent-eval-loop/hold-sketch.json" agent-eval-loop-discover-import hold agent-eval-loop-hold
 run_hub_sketch "$TB/examples/adr-bench-run/hold-sketch.json" adr-bench-run-discover-import hold adr-bench-run-hold
 run_hub_sketch "$TB/examples/aicgseceval/hold-sketch.json" aicgseceval-discover-import hold aicgseceval-hold
+run_hub_sketch "$TB/examples/cyberplayground/hold-sketch.json" cyberplayground-discover-import hold cyberplayground-hold

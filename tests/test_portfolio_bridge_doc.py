@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 50
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 51
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 48
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 49
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 102
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 106
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -52,10 +52,11 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "agent-eval-loop-discover-import" in text
     assert "adr-bench-run-discover-import" in text
     assert "aicgseceval-discover-import" in text
+    assert "cyberplayground-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**40** trend" in text
+    assert "**41** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
