@@ -13,6 +13,17 @@ from .index_load import load_capability_index
 _INDEX_TOP_KEYS = frozenset({"schema_version", "as_of", "metrics"})
 _INDEX_METRIC_KEYS = frozenset({"id", "value", "verifier_command", "retire_after"})
 _GATE_DECISIONS = frozenset({"ship", "hold", "abstain_review"})
+_GATE_RECEIPT_KEYS = frozenset({
+    "decision",
+    "passed",
+    "reasons",
+    "week",
+    "run_id",
+    "cycle_phase",
+    "as_of",
+    "metric_count",
+    "eval_gate",
+})
 
 _TOP_LEVEL_KEYS = frozenset({
     "schema_version",
@@ -117,19 +128,41 @@ def validate_capability_index_file(path: Path) -> dict[str, Any]:
 
 
 def validate_gate_receipt(doc: Any) -> dict[str, Any]:
-    """Structural check for gate-round / gate-index receipts."""
+    """Structural check for gate-round / gate-index receipts (schemas/gate_receipt.v1.json)."""
     if not isinstance(doc, dict):
         raise RoundError("gate receipt must be a JSON object")
+    extra = set(doc) - _GATE_RECEIPT_KEYS
+    if extra:
+        raise RoundError(f"gate receipt has unknown keys: {sorted(extra)}")
     decision = doc.get("decision")
     if decision not in _GATE_DECISIONS:
         raise RoundError(f"gate receipt decision must be one of {sorted(_GATE_DECISIONS)}")
     passed = doc.get("passed")
     if type(passed) is not bool:
         raise RoundError("gate receipt passed must be a boolean")
+    expected_passed = decision == "ship"
+    if passed is not expected_passed:
+        raise RoundError(
+            f"gate receipt passed must be {expected_passed} when decision is {decision!r}"
+        )
     reasons = doc.get("reasons")
     if not isinstance(reasons, list):
         raise RoundError("gate receipt reasons must be an array")
     for index, reason in enumerate(reasons, start=1):
         if not isinstance(reason, str):
             raise RoundError(f"gate receipt reasons[{index}] must be a string")
+    if decision != "ship" and not reasons:
+        raise RoundError("gate receipt must include reasons when decision is not ship")
+    for key in ("week", "run_id", "cycle_phase", "as_of", "eval_gate"):
+        val = doc.get(key)
+        if val is not None and (not isinstance(val, str) or not val.strip()):
+            raise RoundError(f"gate receipt {key} must be a non-empty string when set")
+    metric_count = doc.get("metric_count")
+    if metric_count is not None and (type(metric_count) is not int or metric_count < 0):
+        raise RoundError("gate receipt metric_count must be a non-negative int when set")
     return doc
+
+
+def validate_gate_receipt_file(path: Path) -> dict[str, Any]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    return validate_gate_receipt(raw)

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rsi-lab.local/schemas/gate_receipt.v1.json",
+  "title": "Gate receipt (round or capability index)",
+  "type": "object",
+  "required": ["decision", "passed", "reasons"],
+  "properties": {
+    "decision": { "enum": ["ship", "hold", "abstain_review"] },
+    "passed": { "type": "boolean" },
+    "reasons": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "week": { "type": "string" },
+    "run_id": { "type": "string" },
+    "cycle_phase": { "type": "string" },
+    "as_of": { "type": "string" },
+    "metric_count": { "type": "integer", "minimum": 0 },
+    "eval_gate": { "type": "string" }
+  },
+  "additionalProperties": false
+}
