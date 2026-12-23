@@ -35,6 +35,7 @@ jobs:
             examples/waza/hold-sketch.json
             examples/kitaru/hold-sketch.json
             examples/vercel-agent-eval/hold-sketch.json
+            examples/parsebench/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
