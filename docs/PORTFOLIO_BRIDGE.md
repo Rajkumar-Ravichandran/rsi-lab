@@ -19,7 +19,7 @@ Gate receipt goldens for integrators: `examples/receipts/` (`validate-receipt`, 
 
 Row builder + `compose_harness_eval_discover_stack` in **agent-evals-lab** produces the same portable shape from `data/fixtures/harness_eval_verdict_rows_sketch.json`, pinned to `examples/harness-eval/verdict-sketch.json` on TraceBench (**hold**).
 
-Portfolio verifier: `agent-evals-lab/scripts/verify_discover_ship_sketches.py` — **26** manifest cases (tinman, agent-crop, autofa, …). TraceBench portable-discover smoke: **24** offline `*-discover-import` rows (`tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS`).
+Portfolio verifier: `agent-evals-lab/scripts/verify_discover_ship_sketches.py` — **27** manifest cases (tinman, agent-crop, autofa, …). TraceBench portable-discover smoke: **25** offline `*-discover-import` rows (`tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS`).
 
 ## Practice vs benchmark
 

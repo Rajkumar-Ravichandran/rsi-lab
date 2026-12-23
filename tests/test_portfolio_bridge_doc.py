@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 26
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 27
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 24
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 25
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
