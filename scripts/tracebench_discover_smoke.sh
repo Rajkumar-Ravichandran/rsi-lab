@@ -57,3 +57,4 @@ run_hub_sketch "$TB/examples/strands-eval/hold-sketch.json" strands-eval-discove
 run_hub_sketch "$TB/examples/roller/bench-hold-sketch.json" roller-bench-discover-import hold roller-bench-hold
 run_hub_sketch "$TB/examples/assert-eval/hold-sketch.json" assert-eval-discover-import hold assert-eval-hold
 run_hub_sketch "$TB/examples/waku-gate/hold-sketch.json" waku-gate-discover-import hold waku-gate-hold
+run_hub_sketch "$TB/examples/hindsight-session/hold-sketch.json" hindsight-session-discover-import hold hindsight-session-hold
