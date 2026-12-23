@@ -64,3 +64,4 @@ run_hub_sketch "$TB/examples/agentdojo/hold-sketch.json" agentdojo-discover-impo
 run_hub_sketch "$TB/examples/pinchbench/hold-sketch.json" pinchbench-discover-import hold pinchbench-hold
 run_hub_sketch "$TB/examples/seclaw/hold-sketch.json" seclaw-discover-import hold seclaw-hold
 run_hub_sketch "$TB/examples/adr-detector/hold-sketch.json" adr-detector-discover-import hold adr-detector-hold
+run_hub_sketch "$TB/examples/kevlar/hold-sketch.json" kevlar-discover-import hold kevlar-hold
