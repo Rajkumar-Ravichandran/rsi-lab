@@ -104,3 +104,4 @@ run_hub_sketch "$TB/examples/promptfoo/hold-sketch.json" promptfoo-discover-impo
 run_hub_sketch "$TB/examples/judgeval/hold-sketch.json" judgeval-discover-import hold judgeval-hold
 run_hub_sketch "$TB/examples/openllmetry/hold-sketch.json" openllmetry-discover-import hold openllmetry-hold
 run_hub_sketch "$TB/examples/weave/hold-sketch.json" weave-discover-import hold weave-hold
+run_hub_sketch "$TB/examples/litellm/hold-sketch.json" litellm-discover-import hold litellm-hold
