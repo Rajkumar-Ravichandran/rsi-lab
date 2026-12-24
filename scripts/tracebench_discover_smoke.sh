@@ -121,3 +121,4 @@ run_hub_sketch "$TB/examples/browser-use/hold-sketch.json" browser-use-discover-
 run_hub_sketch "$TB/examples/crewai/hold-sketch.json" crewai-discover-import hold crewai-hold
 run_hub_sketch "$TB/examples/langgraph/hold-sketch.json" langgraph-discover-import hold langgraph-hold
 run_hub_sketch "$TB/examples/autogen/hold-sketch.json" autogen-discover-import hold autogen-hold
+run_hub_sketch "$TB/examples/llama-index/hold-sketch.json" llama-index-discover-import hold llama-index-hold
