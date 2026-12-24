@@ -116,3 +116,4 @@ run_hub_sketch "$TB/examples/routellm/hold-sketch.json" routellm-discover-import
 run_hub_sketch "$TB/examples/ragaai-catalyst/hold-sketch.json" ragaai-catalyst-discover-import hold ragaai-catalyst-hold
 run_hub_sketch "$TB/examples/agno/hold-sketch.json" agno-discover-import hold agno-hold
 run_hub_sketch "$TB/examples/pydantic-ai/hold-sketch.json" pydantic-ai-discover-import hold pydantic-ai-hold
+run_hub_sketch "$TB/examples/smolagents/hold-sketch.json" smolagents-discover-import hold smolagents-hold
