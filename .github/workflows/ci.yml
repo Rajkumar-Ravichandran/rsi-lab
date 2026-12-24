@@ -100,6 +100,7 @@ jobs:
             examples/agno/hold-sketch.json
             examples/pydantic-ai/hold-sketch.json
             examples/smolagents/hold-sketch.json
+            examples/browser-use/hold-sketch.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
