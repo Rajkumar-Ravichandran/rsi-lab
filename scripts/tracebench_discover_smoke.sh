@@ -120,3 +120,4 @@ run_hub_sketch "$TB/examples/smolagents/hold-sketch.json" smolagents-discover-im
 run_hub_sketch "$TB/examples/browser-use/hold-sketch.json" browser-use-discover-import hold browser-use-hold
 run_hub_sketch "$TB/examples/crewai/hold-sketch.json" crewai-discover-import hold crewai-hold
 run_hub_sketch "$TB/examples/langgraph/hold-sketch.json" langgraph-discover-import hold langgraph-hold
+run_hub_sketch "$TB/examples/autogen/hold-sketch.json" autogen-discover-import hold autogen-hold
