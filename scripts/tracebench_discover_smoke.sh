@@ -138,4 +138,5 @@ run_hub_sketch "$TB/examples/tensorrt-llm/hold-sketch.json" tensorrt-llm-discove
 run_hub_sketch "$TB/examples/deepspeed/hold-sketch.json" deepspeed-discover-import hold deepspeed-hold
 run_hub_sketch "$TB/examples/unstructured/hold-sketch.json" unstructured-discover-import hold unstructured-hold
 run_hub_sketch "$TB/examples/chroma/hold-sketch.json" chroma-discover-import hold chroma-hold
+run_hub_sketch "$TB/examples/qdrant/hold-sketch.json" qdrant-discover-import hold qdrant-hold
 run_hub_sketch "$TB/examples/guidance/hold-sketch.json" guidance-discover-import hold guidance-hold
