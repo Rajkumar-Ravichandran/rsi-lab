@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 156
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 157
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 154
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 155
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 421
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 424
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -118,6 +118,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "openhands-discover-import" in text
     assert "camel-discover-import" in text
     assert "a2a-discover-import" in text
+    assert "adk-discover-import" in text
     assert "llm-graph-builder-discover-import" in text
     assert "rag-anything-discover-import" in text
     assert "dspy-discover-import" in text
@@ -160,7 +161,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**146** trend" in text
+    assert "**147** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
