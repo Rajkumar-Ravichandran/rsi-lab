@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 123
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 124
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 121
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 122
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
 EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 322
 
@@ -122,13 +122,14 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "chroma-discover-import" in text
     assert "qdrant-discover-import" in text
     assert "lancedb-discover-import" in text
+    assert "weaviate-discover-import" in text
     assert "guidance-discover-import" in text
     assert "agenta-discover-import" in text
     assert "portkey-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**113** trend" in text
+    assert "**114** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
