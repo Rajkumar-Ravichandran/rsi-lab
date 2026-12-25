@@ -127,3 +127,4 @@ run_hub_sketch "$TB/examples/instructor/hold-sketch.json" instructor-discover-im
 run_hub_sketch "$TB/examples/semantic-kernel/hold-sketch.json" semantic-kernel-discover-import hold semantic-kernel-hold
 run_hub_sketch "$TB/examples/mirascope/hold-sketch.json" mirascope-discover-import hold mirascope-hold
 run_hub_sketch "$TB/examples/outlines/hold-sketch.json" outlines-discover-import hold outlines-hold
+run_hub_sketch "$TB/examples/guardrails/hold-sketch.json" guardrails-discover-import hold guardrails-hold
