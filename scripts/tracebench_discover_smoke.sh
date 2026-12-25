@@ -147,3 +147,4 @@ run_hub_sketch "$TB/examples/agentops/hold-sketch.json" agentops-discover-import
 run_hub_sketch "$TB/examples/runpod/hold-sketch.json" runpod-discover-import hold runpod-hold
 run_hub_sketch "$TB/examples/northflank/hold-sketch.json" northflank-discover-import hold northflank-hold
 run_hub_sketch "$TB/examples/blaxel/hold-sketch.json" blaxel-discover-import hold blaxel-hold
+run_hub_sketch "$TB/examples/baserun/hold-sketch.json" baserun-discover-import hold baserun-hold
