@@ -124,3 +124,4 @@ run_hub_sketch "$TB/examples/autogen/hold-sketch.json" autogen-discover-import h
 run_hub_sketch "$TB/examples/llama-index/hold-sketch.json" llama-index-discover-import hold llama-index-hold
 run_hub_sketch "$TB/examples/dspy/hold-sketch.json" dspy-discover-import hold dspy-hold
 run_hub_sketch "$TB/examples/instructor/hold-sketch.json" instructor-discover-import hold instructor-hold
+run_hub_sketch "$TB/examples/semantic-kernel/hold-sketch.json" semantic-kernel-discover-import hold semantic-kernel-hold
