@@ -133,4 +133,5 @@ run_hub_sketch "$TB/examples/marvin/hold-sketch.json" marvin-discover-import hol
 run_hub_sketch "$TB/examples/sglang/hold-sketch.json" sglang-discover-import hold sglang-hold
 run_hub_sketch "$TB/examples/vllm/hold-sketch.json" vllm-discover-import hold vllm-hold
 run_hub_sketch "$TB/examples/lmdeploy/hold-sketch.json" lmdeploy-discover-import hold lmdeploy-hold
+run_hub_sketch "$TB/examples/haystack/hold-sketch.json" haystack-discover-import hold haystack-hold
 run_hub_sketch "$TB/examples/guidance/hold-sketch.json" guidance-discover-import hold guidance-hold
