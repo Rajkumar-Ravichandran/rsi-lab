@@ -129,3 +129,4 @@ run_hub_sketch "$TB/examples/mirascope/hold-sketch.json" mirascope-discover-impo
 run_hub_sketch "$TB/examples/outlines/hold-sketch.json" outlines-discover-import hold outlines-hold
 run_hub_sketch "$TB/examples/guardrails/hold-sketch.json" guardrails-discover-import hold guardrails-hold
 run_hub_sketch "$TB/examples/baml/hold-sketch.json" baml-discover-import hold baml-hold
+run_hub_sketch "$TB/examples/marvin/hold-sketch.json" marvin-discover-import hold marvin-hold
