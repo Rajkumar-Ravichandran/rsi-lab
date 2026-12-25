@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 112
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 113
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 110
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 111
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
 EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 289
 
@@ -112,6 +112,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "guardrails-discover-import" in text
     assert "baml-discover-import" in text
     assert "marvin-discover-import" in text
+    assert "sglang-discover-import" in text
     assert "agenta-discover-import" in text
     assert "portkey-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
