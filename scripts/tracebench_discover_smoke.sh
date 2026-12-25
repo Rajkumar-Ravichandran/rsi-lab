@@ -142,3 +142,4 @@ run_hub_sketch "$TB/examples/qdrant/hold-sketch.json" qdrant-discover-import hol
 run_hub_sketch "$TB/examples/lancedb/hold-sketch.json" lancedb-discover-import hold lancedb-hold
 run_hub_sketch "$TB/examples/weaviate/hold-sketch.json" weaviate-discover-import hold weaviate-hold
 run_hub_sketch "$TB/examples/guidance/hold-sketch.json" guidance-discover-import hold guidance-hold
+run_hub_sketch "$TB/examples/modal/hold-sketch.json" modal-discover-import hold modal-hold
