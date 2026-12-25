@@ -143,3 +143,4 @@ run_hub_sketch "$TB/examples/lancedb/hold-sketch.json" lancedb-discover-import h
 run_hub_sketch "$TB/examples/weaviate/hold-sketch.json" weaviate-discover-import hold weaviate-hold
 run_hub_sketch "$TB/examples/guidance/hold-sketch.json" guidance-discover-import hold guidance-hold
 run_hub_sketch "$TB/examples/modal/hold-sketch.json" modal-discover-import hold modal-hold
+run_hub_sketch "$TB/examples/agentops/hold-sketch.json" agentops-discover-import hold agentops-hold
