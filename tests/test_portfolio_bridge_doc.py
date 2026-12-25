@@ -133,6 +133,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "agentops-discover-import" in text
     assert "runpod-discover-import" in text
     assert "northflank-discover-import" in text
+    assert "blaxel-discover-import" in text
     assert "llm-graph-builder-discover-import" in text
     assert "rag-anything-discover-import" in text
     assert "dspy-discover-import" in text
@@ -175,7 +176,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**161** trend" in text
+    assert "**162** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
