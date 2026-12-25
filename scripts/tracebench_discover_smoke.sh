@@ -126,3 +126,4 @@ run_hub_sketch "$TB/examples/dspy/hold-sketch.json" dspy-discover-import hold ds
 run_hub_sketch "$TB/examples/instructor/hold-sketch.json" instructor-discover-import hold instructor-hold
 run_hub_sketch "$TB/examples/semantic-kernel/hold-sketch.json" semantic-kernel-discover-import hold semantic-kernel-hold
 run_hub_sketch "$TB/examples/mirascope/hold-sketch.json" mirascope-discover-import hold mirascope-hold
+run_hub_sketch "$TB/examples/outlines/hold-sketch.json" outlines-discover-import hold outlines-hold
