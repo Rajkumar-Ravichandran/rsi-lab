@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 131
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 132
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 129
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 130
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 346
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 349
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -129,13 +129,14 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "letta-discover-import" in text
     assert "cognee-discover-import" in text
     assert "firecrawl-discover-import" in text
+    assert "llama-cpp-discover-import" in text
     assert "guidance-discover-import" in text
     assert "agenta-discover-import" in text
     assert "portkey-discover-import" in text
     assert "portfolio_goal_verify.sh" in text
     assert f"**{EXPECTED_HUB_GOAL_VERIFY_PYTEST}**" in text
     assert f"**{EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS}**" in text
-    assert "**121** trend" in text
+    assert "**122** trend" in text
     assert "**4** portfolio" in text
     assert "DISCOVER_SHIP_MANIFEST_INDEX" in text
 
