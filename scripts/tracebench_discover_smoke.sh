@@ -117,6 +117,7 @@ run_hub_sketch "$TB/examples/ragaai-catalyst/hold-sketch.json" ragaai-catalyst-d
 run_hub_sketch "$TB/examples/agno/hold-sketch.json" agno-discover-import hold agno-hold
 run_hub_sketch "$TB/examples/pydantic-ai/hold-sketch.json" pydantic-ai-discover-import hold pydantic-ai-hold
 run_hub_sketch "$TB/examples/smolagents/hold-sketch.json" smolagents-discover-import hold smolagents-hold
+run_hub_sketch "$TB/examples/browserbase/hold-sketch.json" browserbase-discover-import hold browserbase-hold
 run_hub_sketch "$TB/examples/browser-use/hold-sketch.json" browser-use-discover-import hold browser-use-hold
 run_hub_sketch "$TB/examples/crewai/hold-sketch.json" crewai-discover-import hold crewai-hold
 run_hub_sketch "$TB/examples/langgraph/hold-sketch.json" langgraph-discover-import hold langgraph-hold

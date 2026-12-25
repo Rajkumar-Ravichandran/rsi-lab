@@ -9,11 +9,11 @@ from pathlib import Path
 import pytest
 
 # agent-evals-lab discover_ship_sketch_manifest.json case count (verify_discover_ship_sketches.py)
-EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 174
+EXPECTED_HUB_DISCOVER_SHIP_SKETCHES = 175
 # TraceBench tests/test_portfolio_discover_smoke.EXPECTED_DISCOVER_IMPORTERS
-EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 172
+EXPECTED_PORTABLE_DISCOVER_IMPORTERS = 173
 EXPECTED_HUB_GOAL_VERIFY_PYTEST = 13
-EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 475
+EXPECTED_TRACEBENCH_INTEGRATION_DOC_TESTS = 478
 
 ROOT = Path(__file__).resolve().parents[1]
 BRIDGE = ROOT / "docs" / "PORTFOLIO_BRIDGE.md"
@@ -99,6 +99,7 @@ def test_portfolio_bridge_hub_and_importer_counts() -> None:
     assert "agno-discover-import" in text
     assert "pydantic-ai-discover-import" in text
     assert "smolagents-discover-import" in text
+    assert "browserbase-discover-import" in text
     assert "browser-use-discover-import" in text
     assert "crewai-discover-import" in text
     assert "langgraph-discover-import" in text
