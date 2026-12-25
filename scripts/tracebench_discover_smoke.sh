@@ -148,3 +148,4 @@ run_hub_sketch "$TB/examples/runpod/hold-sketch.json" runpod-discover-import hol
 run_hub_sketch "$TB/examples/northflank/hold-sketch.json" northflank-discover-import hold northflank-hold
 run_hub_sketch "$TB/examples/blaxel/hold-sketch.json" blaxel-discover-import hold blaxel-hold
 run_hub_sketch "$TB/examples/baserun/hold-sketch.json" baserun-discover-import hold baserun-hold
+run_hub_sketch "$TB/examples/skyvern/hold-sketch.json" skyvern-discover-import hold skyvern-hold
