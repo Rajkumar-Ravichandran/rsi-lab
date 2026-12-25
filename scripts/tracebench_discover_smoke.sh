@@ -140,4 +140,5 @@ run_hub_sketch "$TB/examples/unstructured/hold-sketch.json" unstructured-discove
 run_hub_sketch "$TB/examples/chroma/hold-sketch.json" chroma-discover-import hold chroma-hold
 run_hub_sketch "$TB/examples/qdrant/hold-sketch.json" qdrant-discover-import hold qdrant-hold
 run_hub_sketch "$TB/examples/lancedb/hold-sketch.json" lancedb-discover-import hold lancedb-hold
+run_hub_sketch "$TB/examples/weaviate/hold-sketch.json" weaviate-discover-import hold weaviate-hold
 run_hub_sketch "$TB/examples/guidance/hold-sketch.json" guidance-discover-import hold guidance-hold
