@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Repo gate: same as CI (offline + optional TraceBench when sibling exists).
+# Local repo gate (offline + optional TraceBench when sibling exists).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
