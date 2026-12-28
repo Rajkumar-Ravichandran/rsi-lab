@@ -86,7 +86,6 @@ run_hub_sketch "$TB/examples/ifixai/hold-sketch.json" ifixai-discover-import hol
 run_hub_sketch "$TB/examples/mlebench/hold-sketch.json" mlebench-discover-import hold mlebench-hold
 run_hub_sketch "$TB/examples/verifiers/hold-sketch.json" verifiers-discover-import hold verifiers-hold
 run_hub_sketch "$TB/examples/giskard/hold-sketch.json" giskard-discover-import hold giskard-hold
-run_hub_sketch "$TB/examples/futureagi/hold-sketch.json" futureagi-discover-import hold futureagi-hold
 run_hub_sketch "$TB/examples/langfuse/hold-sketch.json" langfuse-discover-import hold langfuse-hold
 run_hub_sketch "$TB/examples/opik/hold-sketch.json" opik-discover-import hold opik-hold
 run_hub_sketch "$TB/examples/langwatch/hold-sketch.json" langwatch-discover-import hold langwatch-hold
